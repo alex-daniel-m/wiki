@@ -1,0 +1,231 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[left=2cm,right=2cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{5}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={TypeScript - Types},
+  pdfauthor={AlexD\_},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{TypeScript - Types}
+\author{AlexD\_}
+\date{}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+\newpage
+
+\hypertarget{introduction}{%
+\section{Introduction}\label{introduction}}
+
+\newpage
+
+\hypertarget{recordstring-never}{%
+\section{Record\textless string,
+never\textgreater{}}\label{recordstring-never}}
+
+\begin{itemize}
+\item
+  In TypeScript, \texttt{Record\textless{}string,\ never\textgreater{}}
+  is a type that represents an object where the keys are of type
+  \texttt{K} and the values are of type \texttt{V}.
+\item
+  \texttt{Record\textless{}string,\ never\textgreater{}} means: \emph{An
+  Object that has keys of type string, but whose value can
+  \textbf{never} exist}.
+\end{itemize}
+
+What kind of object fulfills the condition of havind no assignable
+properties? \textbf{An entirely empty object:} \texttt{\{\}}. Therefore,
+TypeScript accepts that you return \texttt{\{\}} because it maps
+directly to \texttt{Record\textless{}string,\ never\textgreater{}}.
+
+Meaning, in TypeScript, this data type
+\texttt{Record\textless{}string,\ never\textgreater{}}, will always be a
+\texttt{\{\}} ?
+
+\begin{itemize}
+\item
+  The short answer is: \textbf{Yes, in practice and for TypeScript's
+  type system, it represents and empty object} \texttt{\{\}}.
+\item
+  However, there is a small technical nuance that is fascinating and
+  explains why \texttt{Record\textless{}string,\ never\textgreater{}} is
+  used instead of simply writing \texttt{\{\}}.
+\end{itemize}
+
+\hypertarget{the-problem-with-using-in-typescript}{%
+\subsection{\texorpdfstring{The problem with using \texttt{\{\}} in
+TypeScript}{The problem with using \{\} in TypeScript}}\label{the-problem-with-using-in-typescript}}
+
+In TypeScript, the \texttt{\{\}} symbol doesn't exactly mean
+\textbf{empty object}. It means \textbf{any value that is not}
+\texttt{null} or \texttt{undefined}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{/**}
+\CommentTok{ *}
+\CommentTok{ *  }
+\CommentTok{ */}
+
+\CommentTok{// TS allows this!}
+\KeywordTok{const}\NormalTok{ myObject}\OperatorTok{:}\NormalTok{ \{\} }\OperatorTok{=}\NormalTok{ \{ name}\OperatorTok{:} \StringTok{"Carlos"}\OperatorTok{,}\NormalTok{ age}\OperatorTok{:} \DecValTok{30}\NormalTok{ \}}\OperatorTok{;} 
+
+\CommentTok{// TS also allows this!}
+\KeywordTok{const}\NormalTok{ someText}\OperatorTok{:}\NormalTok{ \{\} }\OperatorTok{=} \StringTok{"Hello world"}\OperatorTok{;}               
+\end{Highlighting}
+\end{Shaded}
+
+If I had defined my object like this: \texttt{\{\}}, I could do this
+without TypeScript complaining:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{// Get headers from any function}
+\KeywordTok{const}\NormalTok{ headers }\OperatorTok{=} \ControlFlowTok{await} \FunctionTok{getAuthHeaders}\NormalTok{()}\OperatorTok{;}
+
+\CommentTok{// TS thinks this is valid because headers can be "anything" (thanks to \{\})}
+\BuiltInTok{console}\OperatorTok{.}\FunctionTok{log}\NormalTok{(headers}\OperatorTok{.}\AttributeTok{authorization}\NormalTok{)}\OperatorTok{;}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{the-magic-of-recordstring-never}{%
+\subsection{\texorpdfstring{The magic of
+\texttt{Record\textless{}string,\ never\textgreater{}}}{The magic of Record\textless string, never\textgreater{}}}\label{the-magic-of-recordstring-never}}
+
+By using \texttt{Record\textless{}string,\ never}, you are telling
+TypeScript: \emph{I want an object, but it you try to access any
+property (of type \texttt{string}), its value must be \texttt{never}
+(meaning, it cannot exist).}
+
+This \textbf{forces} the only real value that satisfies the rule to be
+an object with zero properities: \texttt{\{\}}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{// This trips a TS error}
+\CommentTok{// Type \textquotesingle{}\{ name: string; \}\textquotesingle{}}
+\KeywordTok{const}\NormalTok{ test}\OperatorTok{:} \BuiltInTok{Record}\OperatorTok{\textless{}}\DataTypeTok{string}\OperatorTok{,} \DataTypeTok{never}\OperatorTok{\textgreater{}} \OperatorTok{=}\NormalTok{ \{ name}\OperatorTok{:} \StringTok{"Carlos"}\NormalTok{ \}}\OperatorTok{;}
+
+\CommentTok{// This is valid}
+\KeywordTok{const}\NormalTok{ ok}\OperatorTok{:} \BuiltInTok{Record}\OperatorTok{\textless{}}\DataTypeTok{string}\OperatorTok{,} \DataTypeTok{never}\OperatorTok{\textgreater{}} \OperatorTok{=}\NormalTok{ \{\}}\OperatorTok{;}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{how-to-use}{%
+\subsection{How to Use}\label{how-to-use}}
+
+Because I used \texttt{Record\textless{}string,\ never\textgreater{}},
+TypeScript will protect the developer consuming the functions using
+autocomplete and type-checking:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{const}\NormalTok{ headers }\OperatorTok{=} \ControlFlowTok{await} \FunctionTok{getAuthHeaders}\NormalTok{()}\OperatorTok{;}
+
+\ControlFlowTok{if}\NormalTok{ (}\StringTok{\textquotesingle{}authorization\textquotesingle{}} \KeywordTok{in}\NormalTok{ headers)\{}
+    \CommentTok{// Here TypeScript knows that \textquotesingle{}headers\textquotesingle{} has the authorization property}
+    \BuiltInTok{console}\OperatorTok{.}\FunctionTok{log}\NormalTok{(headers}\OperatorTok{.}\AttributeTok{authorization}\NormalTok{)}\OperatorTok{;}
+\NormalTok{\}}
+\ControlFlowTok{else}\NormalTok{\{}
+    \CommentTok{/**}
+\CommentTok{     * Here TypeScript knows that \textquotesingle{}headers\textquotesingle{} is Record}\KeywordTok{\textless{}string}\OtherTok{, never}\KeywordTok{\textgreater{}}
+\CommentTok{     * (an empty object), if you try to write headers.authorization,}
+\CommentTok{     * TS will throw an error immediately.}
+\CommentTok{     */}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

@@ -1,0 +1,31 @@
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox}
+\usepackage{tabularx}
+
+\definecolor{corporate}{RGB}{30,58,138}         % 
+\definecolor{secondary}{RGB}{29,78,216}         % 
+\definecolor{tertiary}{RGB}{2,132,199}          % 
+\definecolor{shadecolor}{RGB}{245,245,245}
+
+\setlength{\tabcolsep}{10pt}
+\renewcommand{\arraystretch}{1.3}
+
+\titleformat{\section}
+{\color{corporate}\LARGE\bfseries}
+{\thesection}
+{1em}
+{}
+[\titlerule]
+
+\titleformat{\subsection}
+{\color{secondary}\Large\bfseries}
+{\thesubsection}
+{1em}
+{}
+
+\titleformat{\subsubsection}
+{\color{tertiary}\large\bfseries}
+{\thesubsubsection}
+{1em}
+{}

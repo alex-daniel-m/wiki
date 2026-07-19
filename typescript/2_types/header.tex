@@ -1,0 +1,40 @@
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox}
+
+\definecolor{corporate}{RGB}{0,70,127}      % Azul oscuro
+\definecolor{secondary}{RGB}{0,120,180}     % Azul claro
+\definecolor{tertiary}{RGB}{90,90,90}       % Gris oscuro
+\definecolor{shadecolor}{RGB}{245,245,245}
+
+\titleformat{\section}
+{\color{corporate}\LARGE\bfseries}
+{\thesection}
+{1em}
+{}
+[\titlerule]
+
+\titleformat{\subsection}
+{\color{secondary}\Large\bfseries}
+{\thesubsection}
+{1em}
+{}
+
+\titleformat{\subsubsection}
+{\color{tertiary}\large\bfseries}
+{\thesubsubsection}
+{1em}
+{}
+
+\renewenvironment{Shaded}
+{\begin{tcolorbox}[
+    colback=gray!8,
+    colframe=gray!25,
+    boxrule=0.3pt,
+    arc=2mm,
+    left=2mm,
+    right=2mm,
+    top=1mm,
+    bottom=1mm
+]}
+{\end{tcolorbox}}
